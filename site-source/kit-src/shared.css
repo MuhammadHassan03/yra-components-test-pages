@@ -1,0 +1,5 @@
+body{font-family:sans-serif;margin:0}
+.site-header,.site-footer{padding:12px;background:#fff}
+.site-header__link,.site-footer__link{color:#bbbbbb;margin-right:12px}  /* low contrast on purpose */
+.card{border:1px solid #ddd;padding:8px;margin:8px;display:inline-block;width:180px}
+.card__title{color:#c8c8c8}   /* low contrast on purpose */

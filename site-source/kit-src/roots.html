@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Roots test</title></head>
+<body data-testid="page-body">
+<main>
+  <h1>Roots test</h1>
+  <!-- R1: data-testid on a wrapper: the wrapper should be the root -->
+  <div data-testid="promo-box"><div><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="80" height="40"></div></div>
+  <!-- R2: custom element: it should be the root -->
+  <promo-banner><span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="80" height="40"></span></promo-banner>
+  <!-- R3 (trap): the words data-testid only inside a title text, NOT an attribute: no root expected -->
+  <div title="see data-testid docs"><span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="80" height="40"></span></div>
+  <!-- R4: plain div, no sign of a component: no root expected -->
+  <div class="wrapper"><span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="80" height="40"></span></div>
+</main>
+<!-- R5: custom element wrapping a landmark (known limit): no root expected -->
+<app-footer><footer><a href="#x" style="color:#cccccc">Faint footer link</a></footer></app-footer>
+</body>
+</html>
