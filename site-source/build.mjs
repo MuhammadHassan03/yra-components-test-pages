@@ -411,7 +411,9 @@ write(
 // ---------------------------------------------------------------------------
 
 cpSync(join(ROOT, 'kit-src'), join(OUT, 'kit'), { recursive: true });
-for (const f of ['index', 'about', 'contact', 'roots', 'classes-1', 'classes-2']) pages.push(`kit/${f}.html`);
+cpSync(join(ROOT, 'deep-src'), join(OUT, 'deep'), { recursive: true });
+for (const f of ['tooltip', 'webforms-1', 'webforms-2', 'nav-1', 'nav-2', 'nav-3', 'long', 'short', 'variants', 'variant', 'longtag-1', 'longtag-2', 'svg-1', 'svg-2', 'shadow-1', 'shadow-2']) pages.push(`deep/${f}.html`);
+for (const f of ['index', 'about', 'contact', 'roots', 'classes-1', 'classes-2', 'new-page', 'new-page-2']) pages.push(`kit/${f}.html`);
 
 // A tiny valid MP4 is not needed: a missing video still makes the media rules run on <video>.
 writeFileSync(join(OUT, 'assets/blank.mp4'), '');

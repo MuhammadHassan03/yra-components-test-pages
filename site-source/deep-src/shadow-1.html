@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Deep: shadow DOM 1</title></head><body><main><h1>Shadow DOM links 1</h1><p>
+<lp-pill></lp-pill>
+<lp-pill></lp-pill>
+<lp-pill></lp-pill>
+<lp-pill></lp-pill>
+</p></main><script>customElements.define('lp-pill', class extends HTMLElement { connectedCallback(){ const r=this.attachShadow({mode:'open'}); r.innerHTML='<style>.sd-link{color:#b9b9b9}</style><a class="sd-link" href="#">Pill link</a>'; } });</script></body></html>
